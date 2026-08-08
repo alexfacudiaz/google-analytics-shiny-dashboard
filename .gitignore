@@ -1,0 +1,21 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio
+.Rproj.user/
+
+# Shiny deployment
+rsconnect/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+TP3/
+link.txt
+TP3.zip
+TP3.pdf
+
+cookies.txt

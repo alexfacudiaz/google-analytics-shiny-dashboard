@@ -1,0 +1,121 @@
+/* fondo barra de navegación */
+.navbar {
+    background-color: #FFFFFF !important;
+    position: relative;
+    border-bottom: none;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.16);
+}
+
+/* barra de navegación con degradado */
+.navbar::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(
+    90deg,
+    #FD4948 0%,
+    #FFCF0F 40%,
+    #1EBC54 75%,
+    #3486FE 100%
+    );
+}
+
+/* estilo titulo */
+.navbar-brand {
+    font-weight: 400;
+    color: #5F6369 !important;
+}
+
+/* estilo paginas de navegación */
+.nav-link {
+    color: #5F6369 !important;
+    font-weight: 400;
+}
+
+/* estilo pagina activa */
+.nav-link.active {
+    color: #000 !important;
+    font-weight: 600;
+    border-bottom: 2px solid #3486FE;
+}
+
+/* estilo sidebar */
+.sidebar {
+    background-color: #F8F9FA;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* estilo titulos */
+h2, h3, h4 {
+    font-weight: 700;
+    color: #000;
+}
+
+/* estilo texto */
+p {
+    color: #5F6369;
+}
+
+/* tarjetas */
+.card {
+    color: #FFFFFF !important;
+    border-radius: 24px;
+    border: none;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* titulo de tarjetas */
+.value-box-title {
+    color: #FFFFFF;
+    font-weight: 400;
+}
+
+/* botones */
+.btn-primary {
+    background-color: #3486FE;
+    border-color: #3486FE;
+}
+
+/* botones hover */
+.btn-primary:hover {
+    background-color: #2B6ED6;
+    border-color: #2B6ED6;
+}
+
+/* footer */
+.footer-app {
+    margin-top: 50px;
+    padding: 20px 0;
+    background-color: #F8F9FA;
+    text-align: center;
+}
+
+.footer-app p {
+    margin-bottom: 5px;
+    color: #5F6369;
+    font-size: 14px;
+}
+
+.footer-app a {
+    color: #3486FE;
+    text-decoration: none;
+}
+
+.footer-app a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* menu hamburguesa*/
+.navbar-toggle {
+    border: 1px solid #5F6369 !important;
+}
+
+.navbar-toggle .icon-bar {
+    background-color: #5F6369 !important;
+}
