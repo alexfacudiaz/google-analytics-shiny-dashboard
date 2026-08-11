@@ -123,8 +123,6 @@ install.packages(c(
 
 The application can then be launched from RStudio by opening `TP3.Rproj` and running `app.R`.
 
-> **Note:** The original dataset is not currently included in this repository. Its publication and redistribution are pending confirmation from the course instructor.
-
 ## Live Demo
 
 The deployed application is available at:

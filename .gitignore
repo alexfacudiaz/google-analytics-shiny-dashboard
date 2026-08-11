@@ -9,7 +9,7 @@
 # Shiny deployment
 rsconnect/
 
-# Sistema operativo
+# OS
 .DS_Store
 Thumbs.db
 
@@ -17,5 +17,3 @@ TP3/
 link.txt
 TP3.zip
 TP3.pdf
-
-cookies.txt
